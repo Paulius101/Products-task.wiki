@@ -1,1 +1,1 @@
-Welcome to the Products-task wiki!
+![image](https://github.com/user-attachments/assets/9ce74861-fc99-4f11-8fb5-545ac2dc65e4)
